@@ -1,6 +1,6 @@
 # Scene Classification using CNN and ResNet50
 
-# Project Overview
+## Project Overview
 
 This project presents a comparative analysis of a Custom Convolutional Neural Network (CNN) trained from scratch and a pretrained ResNet50 model using transfer learning for multi-class scene classification.
 
@@ -8,9 +8,9 @@ The objective is to evaluate the effectiveness of pretrained feature extraction 
 
 ResNet50 achieved a test accuracy of **92.13%** and a multiclass ROC-AUC score of **0.9930**.
 
-# Dataset
+## Dataset
 
-Intel Image Classification Dataset
+**Intel Image Classification Dataset**
 
 [Dataset on Kaggle](https://www.kaggle.com/datasets/puneet6060/intel-image-classification)
 
@@ -23,13 +23,16 @@ The dataset contains images belonging to six scene categories:
 - Sea
 - Street
 
-# Dataset Distribution
- Training - 11,227 |
- Validation - 2,807 
- Testing - 3,000 
- Total labelled images - 17,034 
+### Dataset Distribution
 
-# Technologies Used
+| Dataset | Number of Images |
+|---|---:|
+| Training | 11,227 |
+| Validation | 2,807 |
+| Testing | 3,000 |
+| Total labelled images | 17,034 |
+
+## Technologies Used
 
 - Python
 - PyTorch
@@ -42,8 +45,9 @@ The dataset contains images belonging to six scene categories:
 - Google Colab
 - Kaggle Notebooks
 
-# Model Architectures
-# 1. Custom CNN
+## Model Architectures
+
+### 1. Custom CNN
 
 A convolutional neural network developed from scratch using PyTorch.
 
@@ -60,7 +64,7 @@ Architecture:
 
 Softmax is applied during evaluation to obtain class probabilities.
 
-# 2. Pretrained ResNet50
+### 2. Pretrained ResNet50
 
 Transfer learning is implemented using ResNet50 pretrained on ImageNet.
 
@@ -70,31 +74,31 @@ Transfer learning is implemented using ResNet50 pretrained on ImageNet.
 - Only the final classification layer is trained.
 - ImageNet-specific preprocessing and normalization are applied.
 
-# Training Configuration
+## Training Configuration
 
 | Hyperparameter | Value |
-
- Epochs - 20 
- Batch Size - 32 
- Learning Rate - 0.001 
- Optimizer - Adam 
- Loss Function - CrossEntropyLoss 
- Input Dimensions - 224 × 224 × 3 
+|---|---|
+| Epochs | 20 |
+| Batch Size | 32 |
+| Learning Rate | 0.001 |
+| Optimizer | Adam |
+| Loss Function | CrossEntropyLoss |
+| Input Dimensions | 224 × 224 × 3 |
 
 ## Model Performance Comparison
 
 | Evaluation Metric | Custom CNN | ResNet50 |
-
-| Test Loss | 0.8601 | 0.2113 |
-| Accuracy | 67.90% | 92.13% |
-| Precision (Macro) | 69.34% | 92.28% |
-| Recall (Macro) | 67.89% | 92.38% |
-| F1 Score (Macro) | 67.41% | 92.32%*|
-| ROC-AUC | 0.9245 | 0.9930 |
+|---|---:|---:|
+| Test Loss | 0.8601 | **0.2113** |
+| Accuracy | 67.90% | **92.13%** |
+| Precision (Macro) | 69.34% | **92.28%** |
+| Recall (Macro) | 67.89% | **92.38%** |
+| F1 Score (Macro) | 67.41% | **92.32%** |
+| ROC-AUC | 0.9245 | **0.9930** |
 
 ResNet50 achieved an improvement of **24.23 percentage points in test accuracy** compared to the Custom CNN.
 
-# Evaluation and Visualization
+## Evaluation and Visualization
 
 The models are evaluated using:
 
@@ -107,7 +111,7 @@ The models are evaluated using:
 - Class-wise F1 score comparison
 - Comparative error analysis
 
-# Key Findings
+## Key Findings
 
 - ResNet50 outperformed the Custom CNN across all evaluation metrics.
 - Transfer learning enabled effective classification with only 12,294 trainable parameters in ResNet50.
@@ -115,14 +119,15 @@ The models are evaluated using:
 - The Sea category showed the largest improvement in class-wise F1 score.
 - Glacier and Mountain remained challenging categories due to potential visual similarities.
 
-# Repository Structure
+## Repository Structure
 
 | Notebook | Description |
+|---|---|
 | [Custom_CNN.ipynb](Custom_CNN.ipynb) | Custom CNN architecture, training and evaluation |
 | [ResNet50.ipynb](ResNet50.ipynb) | Transfer learning, feature extraction and evaluation |
 | [Model_Comparison.ipynb](Model_Comparison.ipynb) | Comparative performance visualization and error analysis |
 
-# How to Run
+## How to Run
 
 1. Clone or download this repository.
 2. Open the notebooks using Google Colab, Kaggle or Jupyter Notebook.
@@ -134,10 +139,10 @@ The models are evaluated using:
 A GPU is recommended for model training.
 
 
-# Conclusion
+## Conclusion
 
 The experimental results demonstrate the effectiveness of transfer learning for scene classification. Pretrained ResNet50 achieved substantially higher classification accuracy and lower test loss compared to the Custom CNN, highlighting the benefits of pretrained visual feature representations.
 
-# Author
+## Author
 
 **Vanshika Sharma**
